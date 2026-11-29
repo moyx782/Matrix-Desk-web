@@ -1,0 +1,6 @@
+{
+  "name": "Matrix-Desk Web",
+  "description": "局域网多设备共享与毫秒级实时同步的矩阵暗黑工业风桌面副屏看板系统，内置硬件遥测、共享媒体控制、专注番茄钟与场景编排。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
